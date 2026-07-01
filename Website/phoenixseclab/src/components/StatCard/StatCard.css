@@ -1,0 +1,55 @@
+.statCard{
+
+    background:#111827;
+
+    border:1px solid #253046;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    transition:.3s;
+
+}
+
+.statCard:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#ff5c28;
+
+    box-shadow:0 15px 35px rgba(255,92,40,.20);
+
+}
+
+.statCard__icon{
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+
+}
+
+.statCard h2{
+
+    color:white;
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+
+}
+
+.statCard h3{
+
+    color:#ff5c28;
+
+    margin-bottom:10px;
+
+}
+
+.statCard p{
+
+    color:#94a3b8;
+
+}
